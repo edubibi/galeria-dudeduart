@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -270,11 +270,21 @@
             justify-content: center;
         }
 
-        .cinema-viewport video {
+        .cinema-viewport .cinema-video {
+            position: absolute;
+            top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
+            opacity: 0;
+            transition: opacity 0.45s ease-in-out;
+            background: #000;
+        }
+
+        .cinema-viewport .cinema-video.active {
+            opacity: 1;
         }
 
         .cinema-overlay-meta {
@@ -288,6 +298,8 @@
             justify-content: space-between;
             align-items: flex-end;
             pointer-events: none;
+            z-index: 10;
+            transition: opacity 0.22s ease-in-out;
         }
 
         .cinema-overlay-meta * {
@@ -814,34 +826,35 @@
     <!-- MAIN CINEMA: LIVING ART LOOP SHOWCASE -->
     <section class="cinema-container" id="living-art">
         <div class="cinema-viewport">
-            <video id="mainCinemaPlayer" autoplay loop muted playsinline controls style="transition: opacity 0.22s ease-in-out; background: #000;">
-                <source id="videoSource" src="assets/cinemagraphs/marea_web.mp4" type="video/mp4">
-                Your browser does not support HTML5 video.
+            <!-- DUAL PLAYER BUFFER PARA CROSSFADE 100% FLUIDO SIN PARPADEOS -->
+            <video id="playerA" class="cinema-video active" autoplay loop muted playsinline preload="auto" controls style="z-index: 2; opacity: 1;">
+                <source src="assets/cinemagraphs/marea_web.mp4" type="video/mp4">
             </video>
+            <video id="playerB" class="cinema-video" loop muted playsinline preload="auto" controls style="z-index: 1; opacity: 0;"></video>
             
-            <div class="cinema-overlay-meta">
+            <div class="cinema-overlay-meta notranslate" translate="no" id="cinemaOverlayMeta">
                 <div class="cinema-info">
-                    <h2 id="cinemaTitle">Golden Tide (Marea Dorada)</h2>
+                    <h2 id="cinemaTitle">Marea Dorada (Golden Tide)</h2>
                     <p class="cinema-desc" id="cinemaDesc">
-                        Hypnotic sculptural liquid gold with continuous, harmonic ebb and flow. Designed to create a serene, majestic atmosphere in grand lobbies and luxury lounges.
+                        Océano de oro líquido escultórico con flujo y reflujo armónico y continuo. Diseñado para crear una atmósfera majestuosa y serena en grandes vestíbulos y suites de lujo.
                     </p>
                     <div class="cinema-tags">
-                        <span class="cinema-tag" id="cinemaDuration">40.0s Palindrome Loop</span>
+                        <span class="cinema-tag" id="cinemaDuration">⏱️ 40s • Bucle Continuo</span>
                         <span class="cinema-tag" style="background: rgba(251, 191, 36, 0.2); border-color: #fbbf24; color: #fde68a;">💎 4K Ultra-HD Master Stream</span>
                         <span class="cinema-tag" style="background: rgba(59, 130, 246, 0.2); border-color: #60a5fa; color: #93c5fd;">👑 Licencia B2B: Entrega en 8K Nativo / ProRes 422</span>
-                        <span class="cinema-tag">Architectural Video Wall / The Frame / OLED</span>
+                        <span class="cinema-tag">Videowall Arquitectónico / The Frame / OLED</span>
                     </div>
                 </div>
                 
                 <div class="cinema-controls">
                     <a href="assets/cinemagraphs/visor_nuevos.html" target="_blank" class="ctrl-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background: rgba(96, 165, 250, 0.18); border: 1px solid #60a5fa; color: #93c5fd; font-weight: 600;">
-                        🎬 Ver Mosaico 9 Obras (Grid View)
+                        🎬 Ver Mosaico 12 Obras (Grid View)
                     </a>
                     <button class="ctrl-btn" onclick="toggleCinemaAudio()" id="audioBtn">
-                        🔊 Unmute Audio
+                        🔊 Activar Audio
                     </button>
                     <button class="ctrl-btn" onclick="toggleCinemaFullscreen()">
-                        ⛶ Fullscreen
+                        ⛶ Pantalla Completa (8K Display)
                     </button>
                 </div>
             </div>
@@ -863,14 +876,14 @@
         </div>
 
         <!-- Cinemagraph Strip Selection -->
-        <div class="cinemagraph-strip">
+        <div class="cinemagraph-strip notranslate" translate="no">
             
             <!-- 01. Marea Dorada -->
             <div class="cine-card active" onclick="switchCinemagraph(
                 'assets/cinemagraphs/marea_web.mp4',
-                'Golden Tide (Marea Dorada)',
-                'Hypnotic sculptural liquid gold with continuous, harmonic ebb and flow. Designed to create a serene, majestic atmosphere in grand lobbies and luxury lounges.',
-                '40.0s Palindrome Loop',
+                'Marea Dorada (Golden Tide)',
+                'Océano de oro líquido escultórico con flujo y reflujo armónico y continuo. Diseñado para crear una atmósfera majestuosa y serena en grandes vestíbulos y suites de lujo.',
+                '40.0s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -878,17 +891,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>01. Golden Tide</h4>
-                    <p>Sculptural liquid gold ocean in perpetual calm motion.</p>
-                    <span class="duration">⏱️ 40s • Seamless Loop</span>
+                    <p>Océano de oro líquido escultórico en calma perpetua.</p>
+                    <span class="duration">⏱️ 40s • Bucle Continuo</span>
                 </div>
             </div>
 
             <!-- 02. Paraiso Pared Rota -->
             <div class="cine-card" onclick="switchCinemagraph(
-                'assets/cinemagraphs/PREVIOS/playa en la pared B2B.mp4',
-                'Trompe-l\'œil: Paradise Revealed (Pared Rota)',
-                'A striking architectural illusion. The stone gallery wall fractures to reveal a living tropical turquoise sea with rolling surf and ocean breeze.',
-                '38.5s Endless Loop',
+                'assets/cinemagraphs/paraiso_pared_web.mp4',
+                'Paraíso Revelado (Pared Rota)',
+                'Trampantojo arquitectónico 3D. El muro de piedra de la galería se fractura para revelar un mar turquesa vivo con olas que rompen en la orilla y brisa tropical.',
+                '40.4s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -896,35 +909,35 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>02. Paradise Wall</h4>
-                    <p>3D architectural trompe-l'œil with living turquoise waves.</p>
-                    <span class="duration">⏱️ 38s • 3D Illusion</span>
+                    <p>Trampantojo arquitectónico 3D con olas vivas de color turquesa.</p>
+                    <span class="duration">⏱️ 40s • Ilusión 3D</span>
                 </div>
             </div>
 
-            <!-- 03. Cascada Tropical -->
+            <!-- 03. Cascada en la Selva -->
             <div class="cine-card" onclick="switchCinemagraph(
-                'assets/cinemagraphs/cascada_web.mp4',
-                'Emerald Falls (Cascada de Selva)',
-                'Perpetual freshwater cascade falling through dense rainforest flora. Natural living mist designed to lower heart rates in executive suites and wellness spas.',
-                '41.2s Palindrome Loop',
+                'assets/cinemagraphs/cascada_selva_web.mp4',
+                'Santuario Esmeralda: Cascada en la Selva',
+                'Doble cascada cristalina que desciende hacia una laguna turquesa secreta, envuelta en frondosa vegetación selvática viva y calma ancestral. Ideal para spas y suites wellness.',
+                '41.8s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
                     <div class="play-indicator"></div>
                 </div>
                 <div class="cine-card-info">
-                    <h4>03. Emerald Falls</h4>
-                    <p>Perpetual tropical cascade with mist and living greenery.</p>
-                    <span class="duration">⏱️ 41s • Spa & Wellness</span>
+                    <h4>03. Emerald Sanctuary</h4>
+                    <p>Cascadas de selva virgen desembocan en aguas turquesas apartadas.</p>
+                    <span class="duration">⏱️ 42s • Spa y Bienestar</span>
                 </div>
             </div>
 
             <!-- 04. Canto de Ballena -->
             <div class="cine-card" onclick="switchCinemagraph(
                 'assets/cinemagraphs/ballena_web.mp4',
-                'Leviathan\'s Song (Canto de Ballena)',
-                'Majestic gentle humpback whale swimming through deep crystalline rays of zenith sunlight. Pure serenity for presidential corridors.',
-                '37.0s Endless Loop',
+                'Canto de Ballena (Leviathan\'s Song)',
+                'Majestuosa ballena jorobada navegando serenamente bajo rayos cenitales de luz solar en aguas cristalinas y profundas. Serenidad pura para corredores presidenciales.',
+                '37.0s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -932,17 +945,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>04. Leviathan\'s Song</h4>
-                    <p>Serene deep sea navigation under zenith sunlight rays.</p>
-                    <span class="duration">⏱️ 37s • Meditative Deep</span>
+                    <p>Navegación marina profunda bajo rayos de sol cenitales.</p>
+                    <span class="duration">⏱️ 37s • Meditación Profunda</span>
                 </div>
             </div>
 
             <!-- 05. Deep Down -->
             <div class="cine-card" onclick="switchCinemagraph(
                 'assets/cinemagraphs/deep_down_web.mp4',
-                'Abyssal Sanctuary (Deep Down)',
-                'Subaquatic cathedral of light piercing sapphire depths. Designed for high-contrast OLED installations and architectural backdrops.',
-                '44.0s Seamless Loop',
+                'Santuario Abisal (Deep Down)',
+                'Catedral submarina de luz atravesando las profundidades azul zafiro. Diseñado para instalaciones OLED de alto contraste y fondos arquitectónicos.',
+                '44.0s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -950,17 +963,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>05. Abyssal Sanctuary</h4>
-                    <p>Subaquatic light cathedral piercing infinite deep blues.</p>
-                    <span class="duration">⏱️ 44s • High Contrast OLED</span>
+                    <p>Catedral de luz subacuática atravesando infinitos azules profundos.</p>
+                    <span class="duration">⏱️ 44s • Alto Contraste OLED</span>
                 </div>
             </div>
 
             <!-- 06. Isla Tropical -->
             <div class="cine-card" onclick="switchCinemagraph(
                 'assets/cinemagraphs/isla_web.mp4',
-                'Atoll Horizon (Isla Tropical)',
-                'Pristine private island sanctuary with passing cloud shadows and breathing azure waters. The ultimate vacation aesthetic for hospitality.',
-                '36.0s Endless Loop',
+                'Horizonte de Atolón (Isla Tropical)',
+                'Corrientes de nubes en movimiento y oleaje suave sobre una laguna turquesa prístina en el Pacífico Sur. Atmósfera paradisíaca y relajante para suites resort.',
+                '36.0s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -968,17 +981,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>06. Atoll Horizon</h4>
-                    <p>Passing sky currents over pristine turquoise lagoons.</p>
-                    <span class="duration">⏱️ 36s • Resort Suite</span>
+                    <p>Corrientes de cielo pasando sobre lagunas turquesas prístinas.</p>
+                    <span class="duration">⏱️ 36s • Suite Resort</span>
                 </div>
             </div>
 
             <!-- 07. Vortice Dorado -->
             <div class="cine-card" onclick="switchCinemagraph(
-                'assets/cinemagraphs/PREVIOS/vortice dorado.mp4',
-                'Celestial Golden Vortex',
-                'Slow celestial spiral rotation in pure mineral gold. An iconic, captivating centerpiece for signature hotel entrances and VIP lounges.',
-                '38.0s Endless Loop',
+                'assets/cinemagraphs/vortice_web.mp4',
+                'Vórtice Dorado Celestial',
+                'Espiral cósmica dorada en rotación fluida y destellos continuos en oro mineral puro. Pieza central hipnótica para entradas principales y salones VIP.',
+                '36.3s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -986,17 +999,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>07. Golden Vortex</h4>
-                    <p>Hypnotic celestial gold spiral in slow fluid rotation.</p>
-                    <span class="duration">⏱️ 38s • Grand Entrance</span>
+                    <p>Espiral cósmica dorada hipnótica en lenta rotación fluida.</p>
+                    <span class="duration">⏱️ 36s • Gran Entrada</span>
                 </div>
             </div>
 
             <!-- 08. Surrakis Desert Mirage -->
             <div class="cine-card" onclick="switchCinemagraph(
                 'assets/cinemagraphs/PREVIOS/Surrakis time town.mp4',
-                'Surrakis: Desert Mirage',
-                'Warm atmospheric desert winds drifting across amber dunes and futuristic architectural horizons. A direct dialogue with Arabian architectural heritage.',
-                '39.5s Endless Loop',
+                'Surrakis: Espejismo en el Desierto',
+                'Dunas de ámbar en suspensión y silueta de ciudad desértica atmosférica con aire místico. Herencia y elegancia oriental contemporánea.',
+                '40.0s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -1004,17 +1017,17 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>08. Surrakis Mirage</h4>
-                    <p>Amber dunes and atmospheric desert city skyline.</p>
-                    <span class="duration">⏱️ 40s • Arabian Heritage</span>
+                    <p>Dunas de ámbar y silueta urbana atmosférica del desierto.</p>
+                    <span class="duration">⏱️ 40s • Herencia Oriental</span>
                 </div>
             </div>
 
             <!-- 09. Chronos Horizon (The Time) -->
             <div class="cine-card" onclick="switchCinemagraph(
                 'assets/cinemagraphs/the_time_web.mp4',
-                'Chronos: The Flow of Time (El Tiempo)',
-                'Hypnotic vintage timepiece suspended in blue gravitational light. Subtle dial motion and temporal waves contemplating the illusion of time.',
-                '42.3s Endless Loop',
+                'Chronos: El Flujo del Tiempo (The Time)',
+                'Reloj de bolsillo vintage con halo de ondas temporales y calma contemplativa. Obra maestra filosófica transmitida en 4K UHD Master Stream (original 8K nativo).',
+                '42.3s Bucle Continuo',
                 this
             )">
                 <div class="cine-thumb-icon">
@@ -1022,11 +1035,64 @@
                 </div>
                 <div class="cine-card-info">
                     <h4>09. Chronos (The Time)</h4>
-                    <p>Vintage pocket watch, temporal waves and contemplative stillness.</p>
-                    <span class="duration">⏱️ 42s • Philosophy & Time</span>
+                    <p>Reloj vintage, ondas temporales y quietud contemplativa en 4K.</p>
+                    <span class="duration">⏱️ 42s • Filosofía & Tiempo</span>
                 </div>
             </div>
 
+            <!-- 10. Aurora Boreal Ártica -->
+            <div class="cine-card" onclick="switchCinemagraph(
+                'assets/cinemagraphs/aurora_web.mp4',
+                'Aurora Boreal Ártica (Northern Lights)',
+                'Velos de luz esmeralda y violeta ondulando majestuosamente sobre montañas árticas nevadas. Atmósfera hipnótica de contemplación profunda.',
+                '35.7s Bucle Continuo',
+                this
+            )">
+                <div class="cine-thumb-icon">
+                    <div class="play-indicator"></div>
+                </div>
+                <div class="cine-card-info">
+                    <h4>10. Arctic Aurora</h4>
+                    <p>Velos de luz esmeralda y violeta sobre picos árticos nevados.</p>
+                    <span class="duration">⏱️ 36s • Misticismo Boreal</span>
+                </div>
+            </div>
+
+            <!-- 11. Vuelo Libre (Bandada al Atardecer) -->
+            <div class="cine-card" onclick="switchCinemagraph(
+                'assets/cinemagraphs/pajaros_web.mp4',
+                'Vuelo Libre: Bandada al Atardecer (Birds in Flight)',
+                'Bandada en formación planeando con serenidad sobre un horizonte crepuscular cálido y cielo infinito. Dinamismo suave y sensación de libertad expansiva.',
+                '40.8s Bucle Continuo',
+                this
+            )">
+                <div class="cine-thumb-icon">
+                    <div class="play-indicator"></div>
+                </div>
+                <div class="cine-card-info">
+                    <h4>11. Birds in Flight</h4>
+                    <p>Bandada planeando en formación sobre horizonte crepuscular cálido.</p>
+                    <span class="duration">⏱️ 41s • Serenidad & Vuelo</span>
+                </div>
+            </div>
+
+            <!-- 12. Lienzo Impasto Vivo -->
+            <div class="cine-card" onclick="switchCinemagraph(
+                'assets/cinemagraphs/pintura_cuadro_web.mp4',
+                'Lienzo Impasto Vivo (Living Canvas)',
+                'Pintura al óleo texturizada con pinceladas en relieve escultórico y materia viva en suave movimiento orgánico continuo.',
+                '40.3s Bucle Continuo',
+                this
+            )">
+                <div class="cine-thumb-icon">
+                    <div class="play-indicator"></div>
+                </div>
+                <div class="cine-card-info">
+                    <h4>12. Living Canvas</h4>
+                    <p>Óleo texturizado en relieve escultórico con movimiento orgánico.</p>
+                    <span class="duration">⏱️ 40s • Arte Clásico Vivo</span>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1270,65 +1336,107 @@
 
     <!-- Video Switcher Script -->
     <script>
-        const player = document.getElementById('mainCinemaPlayer');
-        const videoSource = document.getElementById('videoSource');
+        // DUAL PLAYER ENGINE: Zero flash, zero black gap, pure smooth crossfade
+        let activePlayer = document.getElementById('playerA');
+        let standbyPlayer = document.getElementById('playerB');
+        let currentSrc = 'assets/cinemagraphs/marea_web.mp4';
+        
+        const metaOverlay = document.getElementById('cinemaOverlayMeta');
         const titleEl = document.getElementById('cinemaTitle');
         const descEl = document.getElementById('cinemaDesc');
         const durationEl = document.getElementById('cinemaDuration');
         const audioBtn = document.getElementById('audioBtn');
 
+        let isSwitching = false;
+
         function switchCinemagraph(src, title, desc, duration, cardEl) {
-            // Remove active class from all cards
+            if (src === currentSrc && !isSwitching) return;
+            currentSrc = src;
+            isSwitching = true;
+
+            // Highlight card
             document.querySelectorAll('.cine-card').forEach(c => c.classList.remove('active'));
-            if (cardEl) {
-                cardEl.classList.add('active');
-            }
+            if (cardEl) cardEl.classList.add('active');
 
-            // Cinema Crossfade to pure black (NO flash of any poster)
-            player.style.opacity = '0';
-            setTimeout(() => {
-                // Update Metadata during fade
-                titleEl.textContent = title;
-                descEl.textContent = desc;
-                durationEl.textContent = duration;
+            // 1. Prepare standby video while active video CONTINUES playing uninterrupted
+            // (Keep existing metadata visible so it never looks blank or delayed!)
+            standbyPlayer.muted = activePlayer.muted;
+            standbyPlayer.src = src;
+            standbyPlayer.load();
 
-                // Load and play new video
-                videoSource.src = src;
-                player.load();
-                
-                // Fade in once first frame is ready
-                const reveal = () => { player.style.opacity = '1'; };
-                player.addEventListener('playing', reveal, { once: true });
-                player.addEventListener('loadeddata', reveal, { once: true });
-                player.play().catch(e => console.log('Autoplay handled:', e));
-                
-                // Fallback guarantee fade-in
-                setTimeout(reveal, 350);
-            }, 220);
+            let transitioned = false;
+            const executeCrossfade = () => {
+                if (transitioned) return;
+                transitioned = true;
+
+                // Synchronize metadata crossfade with video dissolve
+                if (metaOverlay) {
+                    metaOverlay.style.opacity = '0';
+                    setTimeout(() => {
+                        if (titleEl) titleEl.textContent = title;
+                        if (descEl) descEl.textContent = desc;
+                        if (durationEl) durationEl.textContent = duration;
+                        metaOverlay.style.opacity = '1';
+                    }, 180);
+                }
+
+                // VISUAL DISSOLVE: Standby fades in, Active fades out
+                standbyPlayer.style.zIndex = '2';
+                activePlayer.style.zIndex = '1';
+                standbyPlayer.style.opacity = '1';
+                activePlayer.style.opacity = '0';
+
+                // Swap active & standby player variables
+                const oldActive = activePlayer;
+                activePlayer = standbyPlayer;
+                standbyPlayer = oldActive;
+
+                // After crossfade completes (450ms), pause and release old active player
+                setTimeout(() => {
+                    oldActive.pause();
+                    oldActive.removeAttribute('src');
+                    oldActive.load();
+                    isSwitching = false;
+                }, 480);
+            };
+
+            // Trigger crossfade as soon as new video is actually playing frames
+            standbyPlayer.addEventListener('playing', executeCrossfade, { once: true });
+            standbyPlayer.addEventListener('timeupdate', executeCrossfade, { once: true });
+
+            standbyPlayer.play().catch(e => {
+                console.log('Autoplay handled:', e);
+                setTimeout(executeCrossfade, 250);
+            });
+
+            // Absolute fallback timeout so it never hangs
+            setTimeout(executeCrossfade, 500);
         }
 
         function toggleCinemaAudio() {
-            if (player.muted) {
-                player.muted = false;
-                audioBtn.innerHTML = '🔇 Mute Audio';
+            const isMuted = activePlayer.muted;
+            activePlayer.muted = !isMuted;
+            standbyPlayer.muted = !isMuted;
+            if (!activePlayer.muted) {
+                audioBtn.innerHTML = '🔇 Silenciar Audio';
                 audioBtn.style.borderColor = 'var(--gold)';
                 audioBtn.style.color = 'var(--gold-light)';
             } else {
-                player.muted = true;
-                audioBtn.innerHTML = '🔊 Unmute Audio';
+                audioBtn.innerHTML = '🔊 Activar Audio';
                 audioBtn.style.borderColor = 'var(--border-soft)';
                 audioBtn.style.color = 'var(--text-main)';
             }
         }
 
         function toggleCinemaFullscreen() {
+            const viewport = document.querySelector('.cinema-viewport');
             if (!document.fullscreenElement) {
-                if (player.requestFullscreen) {
-                    player.requestFullscreen();
-                } else if (player.webkitRequestFullscreen) {
-                    player.webkitRequestFullscreen();
-                } else if (player.msRequestFullscreen) {
-                    player.msRequestFullscreen();
+                if (viewport.requestFullscreen) {
+                    viewport.requestFullscreen();
+                } else if (viewport.webkitRequestFullscreen) {
+                    viewport.webkitRequestFullscreen();
+                } else if (viewport.msRequestFullscreen) {
+                    viewport.msRequestFullscreen();
                 }
             } else {
                 if (document.exitFullscreen) {
