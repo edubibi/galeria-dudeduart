@@ -714,7 +714,7 @@
         <!-- ================================================================= -->
         <div class="salas-hero-container">
             <h2 class="salas-hero-headline">MUESTRARIO VIVO DE LA HISTORIA DEL ARTE</h2>
-            <p class="salas-hero-sub">601 obras maestras y 61 estilos propios que narran la evolución técnica de la pintura</p>
+            <p class="salas-hero-sub">603 obras maestras y 62 estilos propios que narran la evolución técnica de la pintura</p>
             <div class="salas-hero-nav">
                 <a href="colecciones.html?sala=sala_1" class="sala-hero-btn" title="Paleolítico Superior al Siglo XVIII">
                     <span>🏛️</span><span><strong>Sala I</strong> Clásico & Rupestre</span>
@@ -741,25 +741,25 @@
         <div class="novedades-clean-container">
             <!-- Novedad 1: Último en llegar -->
             <div class="novedad-clean-card" id="featured-latest">
-                <div class="novedad-label-fine">— ÚLTIMO EN LLEGAR</div>
-                <a id="featured-latest-link" href="visor/index.html?img=..%2Fassets%2F57STUCKEDU%2Fcolumnas_flotantes_zhangjiajie.jpg&title=Las%20Columnas%20Flotantes%20de%20Zhangjiajie%20(Hunan)&category=57%20STUCKEDU&id=58vg_stilo_el_paraguas_rojo" style="text-decoration: none; color: inherit;">
+                <div class="novedad-label-fine">- ÚLTIMO EN LLEGAR</div>
+                <a id="featured-latest-link" href="visor/index.html?img=..%2Fassets%2F62MINIUMX%2F02Sea%20of%20Clouds%2C%20A%20Thousand%20Mountains.jpg&title=Mar%20de%20Nubes%2C%20Mil%20Monta%C3%B1as&category=62%20MINIUMX&id=miniumx_002" style="text-decoration: none; color: inherit;">
                     <div class="novedad-clean-img-box">
-                        <img id="featured-latest-img" src="assets/58VG stilo/El paraguas rojo.jpg" alt="El Paraguas Rojo - 58 VG STILO">
+                        <img id="featured-latest-img" src="assets/62MINIUMX/02Sea of Clouds, A Thousand Mountains.jpg" alt="Mar de Nubes, Mil Montañas - 62 MINIUMX">
                     </div>
-                    <h3 class="novedad-clean-title" id="featured-latest-title">El Paraguas Rojo</h3>
-                    <p class="novedad-clean-category" id="featured-latest-category">58 VG STILO</p>
+                    <h3 class="novedad-clean-title" id="featured-latest-title">Mar de Nubes, Mil Montañas</h3>
+                    <p class="novedad-clean-category" id="featured-latest-category">62 MINIUMX</p>
                 </a>
             </div>
 
             <!-- Novedad 2: Lanzamiento anterior -->
             <div class="novedad-clean-card" id="featured-previous">
-                <div class="novedad-label-fine">— LANZAMIENTO ANTERIOR</div>
-                <a id="featured-previous-link" href="visor/index.html?img=..%2Fassets%2F57STUCKEDU%2Fmujer_en_la_habitacion.jpg&title=Mujer%20en%20la%20Habitaci%C3%B3n&category=57%20STUCKEDU&id=57stuckedu_mujer_en_la_habitacion" style="text-decoration: none; color: inherit;">
+                <div class="novedad-label-fine">- LANZAMIENTO ANTERIOR</div>
+                <a id="featured-previous-link" href="visor/index.html?img=..%2Fassets%2F58VG%20stilo%2FEl%20paraguas%20rojo.jpg&title=El%20Paraguas%20Rojo&category=58%20VG%20STILO&id=58vg_stilo_el_paraguas_rojo" style="text-decoration: none; color: inherit;">
                     <div class="novedad-clean-img-box">
-                        <img id="featured-previous-img" src="assets/57STUCKEDU/mujer_en_la_habitacion.jpg" alt="Mujer en la Habitación - 57 STUCKEDU">
+                        <img id="featured-previous-img" src="assets/58VG stilo/El paraguas rojo.jpg" alt="El Paraguas Rojo - 58 VG STILO">
                     </div>
-                    <h3 class="novedad-clean-title" id="featured-previous-title">Mujer en la Habitación</h3>
-                    <p class="novedad-clean-category" id="featured-previous-category">57 STUCKEDU</p>
+                    <h3 class="novedad-clean-title" id="featured-previous-title">El Paraguas Rojo</h3>
+                    <p class="novedad-clean-category" id="featured-previous-category">58 VG STILO</p>
                 </a>
             </div>
         </div>
@@ -943,24 +943,28 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             if (typeof artworkData !== 'undefined' && artworkData.length > 0) {
-                let latest = artworkData.find(a => a.id === '58vg_stilo_el_paraguas_rojo');
-                let previous = artworkData.find(a => a.id === '57stuckedu_mujer_en_la_habitacion');
+                // REGLA PORTADA (desplazamiento automático izquierda->derecha):
+                // - "ÚLTIMO EN LLEGAR" (izquierda) = obra recién dada de alta.
+                // - "LANZAMIENTO ANTERIOR" (derecha) = la que antes estaba en "ÚLTIMO EN LLEGAR".
+                // Al dar de alta una obra nueva: mover el id de 'latest' al de 'previous' y poner el nuevo id en 'latest'.
+                let latest = artworkData.find(a => a.id === 'miniumx_002');
+                let previous = artworkData.find(a => a.id === '58vg_stilo_el_paraguas_rojo');
 
                 if (latest) {
                     const safeUrl = encodeURI(latest.src).replace(/'/g, "%27");
                     document.getElementById('featured-latest-img').src = safeUrl;
-                    document.getElementById('featured-latest-title').textContent = latest.title || 'Las Columnas Flotantes de Zhangjiajie (Hunan)';
-                    document.getElementById('featured-latest-category').textContent = latest.category || '57 STUCKEDU';
-                    document.getElementById('featured-latest-link').href = `visor/index.html?img=${encodeURIComponent('../' + latest.src)}&title=${encodeURIComponent(latest.title)}&category=${encodeURIComponent(latest.category)}&id=${latest.id}`;
+                    document.getElementById('featured-latest-title').textContent = latest.title || 'Mar de Nubes, Mil Montañas';
+                    document.getElementById('featured-latest-category').textContent = latest.category || '62 MINIUMX';
+                    document.getElementById('featured-latest-link').href = isor/index.html?img=&title=&category=&id=;
                     document.getElementById('featured-latest').style.display = 'block';
                 }
 
                 if (previous) {
                     const safeUrl = encodeURI(previous.src).replace(/'/g, "%27");
                     document.getElementById('featured-previous-img').src = safeUrl;
-                    document.getElementById('featured-previous-title').textContent = previous.title || 'Mujer en la Habitación';
-                    document.getElementById('featured-previous-category').textContent = previous.category || '57 STUCKEDU';
-                    document.getElementById('featured-previous-link').href = `visor/index.html?img=${encodeURIComponent('../' + previous.src)}&title=${encodeURIComponent(previous.title)}&category=${encodeURIComponent(previous.category)}&id=${previous.id}`;
+                    document.getElementById('featured-previous-title').textContent = previous.title || 'El Paraguas Rojo';
+                    document.getElementById('featured-previous-category').textContent = previous.category || '58 VG STILO';
+                    document.getElementById('featured-previous-link').href = isor/index.html?img=&title=&category=&id=;
                     document.getElementById('featured-previous').style.display = 'block';
                 }
             }

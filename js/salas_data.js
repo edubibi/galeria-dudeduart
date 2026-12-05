@@ -12,7 +12,7 @@ const SALAS_CONFIG = {
         icon: "🏛️",
         period: "Paleolítico al Arte Contemporáneo",
         badge: "CATÁLOGO GLOBAL",
-        desc: "601 obras maestras y 61 series temáticas que componen el Muestrario Vivo de la Historia de la Pintura. Un recorrido cronológico, técnico y pedagógico guiado por una sola visión creadora.",
+        desc: "603 obras maestras y 62 series temáticas que componen el Muestrario Vivo de la Historia de la Pintura. Un recorrido cronológico, técnico y pedagógico guiado por una sola visión creadora.",
         categories: []
     },
     "sala_1": {
@@ -26,6 +26,7 @@ const SALAS_CONFIG = {
         desc: "Desde el despertar del arte parietal con pigmentos de óxido, carbón y arpillera rústica (Serie RUPESSE) hasta la precisión matemática del canon renacentista, el dibujo anatómico, el carbón monumental sobre piedra y la tinta milenaria sobre papel oriental.",
         categories: [
             "61 RUPESSE",
+            "62 MINIUMX",
             "00 EDUSSE",
             "06 IDE CLASSIC",
             "51 NEO-CLASICC",

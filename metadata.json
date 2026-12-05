@@ -6078,5 +6078,29 @@
         "price": "2.800,00",
         "tech_info": "Pigmento natural, tierras ocres, carbón y huella dactilar de autor sobre tejido de arpillera/lino rústico deshilachado.",
         "sold": false
+    },
+    "miniumx_001": {
+        "id": "miniumx_001",
+        "title": "Hasta la Luz del Amanecer",
+        "category": "62 MINIUMX",
+        "src": "assets/62MINIUMX/01Until the Morning Light.jpg",
+        "description": "Paisaje de tránsito espiritual donde la noche se disuelve en una promesa de claridad. La escena se construye con una pincelada minuciosa y capas veladas que modelan la bruma, los silencios del horizonte y el primer pulso dorado del día. La atmósfera, suspendida entre lo onírico y lo contemplativo, envuelve al espectador en una calma lenta, como si el tiempo respirara antes de romper la luz.",
+        "size": "Consultar",
+        "price": "3.800,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con veladuras sucesivas, microdetail de pincel y acabados mates-satinados de profundidad atmosférica. Serie 62 MINIUMX (obra original creada por Eduardo Ramírez de Cartagena).",
+        "date": "12/2026",
+        "sold": false
+    },
+    "miniumx_002": {
+        "id": "miniumx_002",
+        "title": "Mar de Nubes, Mil Montañas",
+        "category": "62 MINIUMX",
+        "src": "assets/62MINIUMX/02Sea of Clouds, A Thousand Mountains.jpg",
+        "description": "Visión monumental de cumbres emergiendo entre un océano de niebla, inspirada en la grandeza contemplativa de los paisajes de montaña. La composición despliega planos sucesivos y una gradación tonal milimétrica que sugiere distancia infinita, humedad suspendida y silencio sagrado. Cada veladura construye una sensación de inmensidad serena, donde la naturaleza aparece como templo y misterio.",
+        "size": "Consultar",
+        "price": "4.200,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con veladuras atmosféricas, trabajo de miniado pictórico y control tonal en capas para profundidad espacial. Serie 62 MINIUMX (obra original creada por Eduardo Ramírez de Cartagena).",
+        "date": "12/2026",
+        "sold": false
     }
 }
