@@ -56,7 +56,6 @@ function init() {
 
     renderGrid(dataToLoad);
     setupSearch();
-    setupMusic();
     setupHero();
     incrementVisitorCounter();
 
@@ -371,59 +370,6 @@ window.closeHero = function () {
     document.body.style.overflow = ''; // Unlock scroll
     document.body.style.overflowY = 'auto'; // Ensure it can scroll again if needed
 };
-
-
-
-// --- MUSIC ---
-function setupMusic() {
-    const audio = document.getElementById('bgMusic');
-    const musicBtn = document.getElementById('musicBtn');
-
-    if (!audio || !musicBtn) return;
-
-    // Same logic as before roughly
-    musicBtn.addEventListener('click', () => {
-        if (audio.paused) {
-            audio.play().catch(e => console.error(e));
-            musicBtn.innerText = "⏸ PAUSE";
-            musicBtn.classList.add('playing');
-        } else {
-            audio.pause();
-            musicBtn.innerText = "🎵 MÚSICA";
-            musicBtn.classList.remove('playing');
-        }
-    });
-
-    // Optional: Keep playlist logic if needed, but simplicity first.
-    // If playlist is key, we can re-add the array logic.
-    // Re-adding simple playlist logic for continuity
-    const playlist = [
-        "01Medianoche-en-la-Terraza.mp3",
-        "All_around_if_you_want.mp3",
-        "Black_and_grey_.mp3",
-        "Close_Your_Feelings_Extended.mp3",
-        "Groove_or_not.mp3",
-        "Heaven_s_Glow.mp3",
-        "Man_island_beach.mp3",
-        "Meanwhile_I_Love_You.mp3",
-        "Saxo_by_the_clouds.mp3",
-        "Saxophone_Serenade.mp3",
-        "Secret-of-Velvet.mp3",
-        "Sharp-echoes.mp3",
-        "Soft-corners.mp3",
-        "Voices_for_dreams.mp3",
-        "Woman_on_the_island_beach.mp3"
-    ];
-    let trackIdx = 0;
-    const basePath = "../assets/music/";
-    audio.src = basePath + playlist[0];
-
-    audio.addEventListener('ended', () => {
-        trackIdx = (trackIdx + 1) % playlist.length;
-        audio.src = basePath + playlist[trackIdx];
-        audio.play().catch(e => console.log(e));
-    });
-}
 
 // --- VISITOR LOCAL STATS ---
 function incrementVisitorCounter() {
