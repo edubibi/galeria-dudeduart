@@ -6981,5 +6981,17 @@ const artworkData = [
         "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con veladuras atmosféricas y trabajo de miniado pictórico. Serie 62 MINIUMX (obra original creada por Eduardo Ramírez de Cartagena).",
         "date": "12/2026",
         "sold": false
+    },
+    {
+        "id": "miniumx_005",
+        "title": "El Jinete del Alba",
+        "category": "62 MINIUMX",
+        "src": "assets/62MINIUMX/05El Jinete del Alba.jpg",
+        "description": "Obra original de la serie 62 MINIUMX, creada por Eduardo Ramírez de Cartagena.",
+        "size": "Consultar",
+        "price": "4.200,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con veladuras atmosféricas y trabajo de miniado pictórico. Serie 62 MINIUMX (obra original creada por Eduardo Ramírez de Cartagena).",
+        "date": "12/2026",
+        "sold": false
     }
 ];
