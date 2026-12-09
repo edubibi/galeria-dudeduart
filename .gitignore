@@ -15,3 +15,27 @@ assets/hotel_rooms/
 _ARCHIVADOS_DUDEDUART/
 JUSTIFICANTE_PAGO_DOMINIO_2026.png
 REGISTRO_PAGO_DOMINIO.md
+
+# ---------------------------------------------------------------------------
+# MATERIAL PESADO FUERA DE GIT (se conserva en disco local, no se publica)
+# GitHub Pages rechaza despliegues > 1 GB. Estas carpetas siguen existiendo en
+# local pero NO forman parte del repositorio ni del sitio publicado.
+# Para volver a publicar algo: quitar su linea de aqui y `git add -f <ruta>`.
+# ---------------------------------------------------------------------------
+assets_poster/
+promos/
+behance markeing/
+social_launch_pack/
+documentacion_y_planificacion/
+herramientas_mantenimiento/
+MIS GALERIAS SHOP/
+assets/music/
+assets/music.mp3
+assets/cinemagraphs_sources/
+
+# Cinemagraphs: solo se publican los dos que usa la portada y el visor.
+# El resto (y las fuentes/previews) se queda en local.
+assets/cinemagraphs/*
+!assets/cinemagraphs/cascada_web.mp4
+!assets/cinemagraphs/marea_web.mp4
+!assets/cinemagraphs/visor_nuevos.html
