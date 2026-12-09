@@ -36,6 +36,13 @@ assets/cinemagraphs_sources/
 # Cinemagraphs: solo se publican los dos que usa la portada y el visor.
 # El resto (y las fuentes/previews) se queda en local.
 assets/cinemagraphs/*
+assets/cinemagraphs/PREVIOS/
 !assets/cinemagraphs/cascada_web.mp4
 !assets/cinemagraphs/marea_web.mp4
 !assets/cinemagraphs/visor_nuevos.html
+
+# Material interno / mantenimiento: no forma parte del sitio publicado.
+admin.html
+AGENTS.md
+HISTORIA_DEL_ARTE_DUDEDUART.md
+*.bat
