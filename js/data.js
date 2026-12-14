@@ -6969,5 +6969,89 @@ const artworkData = [
         "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con veladuras atmosféricas y trabajo de miniado pictórico. Serie 62 MINIUMX (obra original creada por Eduardo Ramírez de Cartagena).",
         "date": "12/2026",
         "sold": false
+    },
+    {
+        "id": "figuratesse_001",
+        "title": "Calao Rinoceronte de Sumatra",
+        "category": "63 FIGURATESSE",
+        "src": "assets/63FIGURATESSE/Calao Rinoceronte de Sumatra.jpg",
+        "description": "Un calao rinoceronte se posa sobre una rama en medio de una vegetación tropical exuberante. El gran pico y su cresta anaranjada destacan frente a los verdes profundos, mientras las pinceladas y salpicaduras aportan energía a la escena.",
+        "size": "Consultar",
+        "price": "5.100,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con pincelada expresiva, capas cromáticas y contrastes texturales. Serie 63 FIGURATESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "figuratesse_002",
+        "title": "Flamingo de Malasia",
+        "category": "63 FIGURATESSE",
+        "src": "assets/63FIGURATESSE/Flamingo de Malasia.jpg",
+        "description": "Un flamenco despliega sus alas sobre una superficie de agua de tonos terrosos y azulados. El rosa del cuello y los intensos matices naranja y negro del plumaje crean un foco vibrante, enmarcado por gestos pictóricos y salpicaduras de color.",
+        "size": "Consultar",
+        "price": "4.900,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con pincelada expresiva, capas cromáticas y contrastes texturales. Serie 63 FIGURATESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "figuratesse_003",
+        "title": "Ibis Escarlata Roja",
+        "category": "63 FIGURATESSE",
+        "src": "assets/63FIGURATESSE/ibis escarlata roja en Kolala Lumpur.jpg",
+        "description": "El ibis escarlata ocupa el primer plano con un plumaje rojo intenso que contrasta con el fondo de verdes, amarillos y azules. Las marcas gestuales y las capas de color realzan su silueta y dan movimiento al entorno vegetal.",
+        "size": "Consultar",
+        "price": "6.200,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con pincelada expresiva, capas cromáticas y contrastes texturales. Serie 63 FIGURATESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "figuratesse_004",
+        "title": "Pavo Real de la India",
+        "category": "63 FIGURATESSE",
+        "src": "assets/63FIGURATESSE/Pavo Real de la_India.jpg",
+        "description": "Un pavo real de plumaje azul intenso se alza ante un abanico de plumas cubiertas de ocelos. El verde del paisaje y los acentos amarillos y turquesa construyen una escena ornamental de gran riqueza cromática y presencia.",
+        "size": "Consultar",
+        "price": "5.800,00",
+        "tech_info": "Técnica mixta de alta precisión sobre soporte rígido, con pincelada expresiva, capas cromáticas y contrastes texturales. Serie 63 FIGURATESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "xilographtesse_001",
+        "title": "Flor de Arena",
+        "category": "64 XILOGRAPHTESSE",
+        "src": "assets/64XILOGRAPHTESSE/flor-de-arena.jpg",
+        "description": "Retrato de una mujer con tocado de plumas y ornamentos, construido con contornos incisivos y planos de color terroso. La trama y las marcas visibles evocan la impresión xilográfica y dan a la figura una presencia serena y monumental.",
+        "size": "Consultar",
+        "price": "6.000,00",
+        "tech_info": "Xilografía de autor sobre soporte rígido, con líneas talladas, tramas de impresión y paleta de tonos minerales. Serie 64 XILOGRAPHTESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "xilographtesse_002",
+        "title": "Go Hang",
+        "category": "64 XILOGRAPHTESSE",
+        "src": "assets/64XILOGRAPHTESSE/go_hang.jpg",
+        "description": "Retrato de una joven enmarcado por líneas ornamentales y formas fluidas que recorren el fondo y la figura. La textura granulada, los contornos definidos y los tonos cálidos y azules recrean la fuerza gráfica de una estampa xilográfica.",
+        "size": "Consultar",
+        "price": "6.200,00",
+        "tech_info": "Xilografía de autor sobre soporte rígido, con líneas talladas, tramas de impresión y paleta de tonos minerales. Serie 64 XILOGRAPHTESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
+    },
+    {
+        "id": "xilographtesse_003",
+        "title": "Sally",
+        "category": "64 XILOGRAPHTESSE",
+        "src": "assets/64XILOGRAPHTESSE/Sally.jpg",
+        "description": "Una mujer pelirroja sonríe en un paisaje de campo, rodeada de flores y vegetación. Los contornos oscuros, las áreas de color plano y la textura de grano de impresión unen el retrato y el entorno en una estampa cálida y narrativa.",
+        "size": "Consultar",
+        "price": "6.700,00",
+        "tech_info": "Xilografía de autor sobre soporte rígido, con líneas talladas, tramas de impresión y paleta de tonos minerales. Serie 64 XILOGRAPHTESSE (obra original creada por Eduardo Ramírez de Cartagena).",
+        "sold": false,
+        "date": "12/2026"
     }
 ];

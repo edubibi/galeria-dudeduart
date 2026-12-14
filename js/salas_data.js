@@ -12,7 +12,7 @@ const SALAS_CONFIG = {
         icon: "🏛️",
         period: "Paleolítico al Arte Contemporáneo",
         badge: "CATÁLOGO GLOBAL",
-        desc: "603 obras maestras y 62 series temáticas que componen el Muestrario Vivo de la Historia de la Pintura. Un recorrido cronológico, técnico y pedagógico guiado por una sola visión creadora.",
+        desc: "611 obras maestras y 64 series temáticas que componen el Muestrario Vivo de la Historia de la Pintura. Un recorrido cronológico, técnico y pedagógico guiado por una sola visión creadora.",
         categories: []
     },
     "sala_1": {
@@ -27,6 +27,7 @@ const SALAS_CONFIG = {
         categories: [
             "61 RUPESSE",
             "62 MINIUMX",
+            "63 FIGURATESSE",
             "00 EDUSSE",
             "06 IDE CLASSIC",
             "51 NEO-CLASICC",
@@ -65,6 +66,7 @@ const SALAS_CONFIG = {
         categories: [
             "53 MONETESSE",
             "58 VG STILO",
+            "64 XILOGRAPHTESSE",
             "03 EXPNEOPLUS",
             "50 NEO FAUVE",
             "02 CUBESSE STILO",
