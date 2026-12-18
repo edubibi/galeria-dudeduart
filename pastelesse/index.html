@@ -235,6 +235,20 @@
       transition:transform 0.6s ease;
       background:#EAE7E1;
     }
+    /* Image protection */
+    .art-media, .art-media img, .lb-figure, .lb-figure img, .hero-logo, .header-logo{
+      -webkit-user-select:none;
+      user-select:none;
+      -webkit-touch-callout:none;
+      -webkit-user-drag:none;
+    }
+    .art-media{position:relative;}
+    .art-media::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:transparent;
+    }
     .art-card:hover .art-media img{
       transform:scale(1.012);
     }
@@ -650,7 +664,7 @@
 
   <header class="site-header">
     <div class="brand-lockup">
-      <img class="header-logo" src="../assets/logo_banner_original.png" alt="DudeDuArt logo">
+      <img class="header-logo" src="../assets/logo_banner_original.png" alt="DudeDuArt logo" draggable="false">
       <a class="brand-mark" href="https://dudeduart.es/" aria-label="DudeDuArt">
         DUDEDUART
         <span>Eduardo Ramírez de Cartagena</span>
@@ -687,7 +701,7 @@
       <div class="gallery-grid" id="grid-mediterraneo">
         <figure class="art-card" data-index="0" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/01_Torre_sobre_el_Acantilado_Cliffside_Watchtower.jpg" alt="Torre sobre el Acantilado / Cliffside Watchtower" loading="lazy">
+            <img src="img/mediterraneo/01_Torre_sobre_el_Acantilado_Cliffside_Watchtower.jpg" alt="Torre sobre el Acantilado / Cliffside Watchtower" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">01 / 11</span>
@@ -698,7 +712,7 @@
 
         <figure class="art-card" data-index="1" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/02_Balcon_Blanco_al_Mediterraneo_White_Balcony_Over_the_Sea.jpg" alt="Balcón Blanco al Mediterráneo / White Balcony Over the Sea" loading="lazy">
+            <img src="img/mediterraneo/02_Balcon_Blanco_al_Mediterraneo_White_Balcony_Over_the_Sea.jpg" alt="Balcón Blanco al Mediterráneo / White Balcony Over the Sea" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">02 / 11</span>
@@ -709,7 +723,7 @@
 
         <figure class="art-card" data-index="2" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/03_Bahia_de_la_Torre_Antigua_Ancient_Tower_Bay.jpg" alt="Bahía de la Torre Antigua / Ancient Tower Bay" loading="lazy">
+            <img src="img/mediterraneo/03_Bahia_de_la_Torre_Antigua_Ancient_Tower_Bay.jpg" alt="Bahía de la Torre Antigua / Ancient Tower Bay" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">03 / 11</span>
@@ -720,7 +734,7 @@
 
         <figure class="art-card" data-index="3" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/04_Callejon_de_Buganvillas_Bougainvillea_Alley.jpg" alt="Callejón de Buganvillas / Bougainvillea Alley" loading="lazy">
+            <img src="img/mediterraneo/04_Callejon_de_Buganvillas_Bougainvillea_Alley.jpg" alt="Callejón de Buganvillas / Bougainvillea Alley" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">04 / 11</span>
@@ -731,7 +745,7 @@
 
         <figure class="art-card" data-index="4" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/05_Barcas_bajo_el_Castillo_Boats_Beneath_the_Castle.jpg" alt="Barcas bajo el Castillo / Boats Beneath the Castle" loading="lazy">
+            <img src="img/mediterraneo/05_Barcas_bajo_el_Castillo_Boats_Beneath_the_Castle.jpg" alt="Barcas bajo el Castillo / Boats Beneath the Castle" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">05 / 11</span>
@@ -742,7 +756,7 @@
 
         <figure class="art-card" data-index="5" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/06_Cala_de_los_Penones_Sea_Stacks_Cove.jpg" alt="Cala de los Peñones / Sea Stacks Cove" loading="lazy">
+            <img src="img/mediterraneo/06_Cala_de_los_Penones_Sea_Stacks_Cove.jpg" alt="Cala de los Peñones / Sea Stacks Cove" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">06 / 11</span>
@@ -753,7 +767,7 @@
 
         <figure class="art-card" data-index="6" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/07_El_Faro_de_la_Calma_Lighthouse_of_Calm.jpg" alt="El Faro de la Calma / Lighthouse of Calm" loading="lazy">
+            <img src="img/mediterraneo/07_El_Faro_de_la_Calma_Lighthouse_of_Calm.jpg" alt="El Faro de la Calma / Lighthouse of Calm" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">07 / 11</span>
@@ -764,7 +778,7 @@
 
         <figure class="art-card" data-index="7" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/08_Horizonte_Blanco_en_la_Costa_White_Coastal_Horizon.jpg" alt="Horizonte Blanco en la Costa / White Coastal Horizon" loading="lazy">
+            <img src="img/mediterraneo/08_Horizonte_Blanco_en_la_Costa_White_Coastal_Horizon.jpg" alt="Horizonte Blanco en la Costa / White Coastal Horizon" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">08 / 11</span>
@@ -775,7 +789,7 @@
 
         <figure class="art-card" data-index="8" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/09_Barcas_en_Agua_Cristalina_Boats_on_Crystal_Water.jpg" alt="Barcas en Agua Cristalina / Boats on Crystal Water" loading="lazy">
+            <img src="img/mediterraneo/09_Barcas_en_Agua_Cristalina_Boats_on_Crystal_Water.jpg" alt="Barcas en Agua Cristalina / Boats on Crystal Water" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">09 / 11</span>
@@ -786,7 +800,7 @@
 
         <figure class="art-card" data-index="9" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/10_Rincon_Florido_hacia_el_Mar_Blossoming_Path_to_the_Sea.jpg" alt="Rincón Florido hacia el Mar / Blossoming Path to the Sea" loading="lazy">
+            <img src="img/mediterraneo/10_Rincon_Florido_hacia_el_Mar_Blossoming_Path_to_the_Sea.jpg" alt="Rincón Florido hacia el Mar / Blossoming Path to the Sea" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">10 / 11</span>
@@ -797,7 +811,7 @@
 
         <figure class="art-card" data-index="10" data-series="med">
           <div class="art-media">
-            <img src="img/mediterraneo/11_Tejados_sobre_la_Bahia_Rooftops_Above_the_Bay.jpg" alt="Tejados sobre la Bahía / Rooftops Above the Bay" loading="lazy">
+            <img src="img/mediterraneo/11_Tejados_sobre_la_Bahia_Rooftops_Above_the_Bay.jpg" alt="Tejados sobre la Bahía / Rooftops Above the Bay" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">11 / 11</span>
@@ -821,7 +835,7 @@
       <div class="gallery-grid" id="grid-horizontes">
         <figure class="art-card" data-index="0" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/02_Geometria_Calida_en_Espatula_Warm_Palette_Knife_Geometry.jpg" alt="Geometría Cálida en Espátula / Warm Palette Knife Geometry" loading="lazy">
+            <img src="img/horizontes/02_Geometria_Calida_en_Espatula_Warm_Palette_Knife_Geometry.jpg" alt="Geometría Cálida en Espátula / Warm Palette Knife Geometry" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">01 / 10</span>
@@ -832,7 +846,7 @@
 
         <figure class="art-card" data-index="1" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/03_Orilla_de_Luz_Dorada_Golden_Light_Shoreline.jpg" alt="Orilla de Luz Dorada / Golden Light Shoreline" loading="lazy">
+            <img src="img/horizontes/03_Orilla_de_Luz_Dorada_Golden_Light_Shoreline.jpg" alt="Orilla de Luz Dorada / Golden Light Shoreline" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">02 / 10</span>
@@ -843,7 +857,7 @@
 
         <figure class="art-card" data-index="2" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/06_Dunas_bajo_el_Sol_Velado_Dunes_Under_Veiled_Sun.jpg" alt="Dunas bajo el Sol Velado / Dunes Under Veiled Sun" loading="lazy">
+            <img src="img/horizontes/06_Dunas_bajo_el_Sol_Velado_Dunes_Under_Veiled_Sun.jpg" alt="Dunas bajo el Sol Velado / Dunes Under Veiled Sun" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">03 / 10</span>
@@ -854,7 +868,7 @@
 
         <figure class="art-card" data-index="3" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/07_Velero_en_la_Calma_Sailboat_in_Stillness.jpg" alt="Velero en la Calma / Sailboat in Stillness" loading="lazy">
+            <img src="img/horizontes/07_Velero_en_la_Calma_Sailboat_in_Stillness.jpg" alt="Velero en la Calma / Sailboat in Stillness" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">04 / 10</span>
@@ -865,7 +879,7 @@
 
         <figure class="art-card" data-index="4" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/09_Claustro_de_Luz_Silenciosa_Cloister_of_Silent_Light.jpg" alt="Claustro de Luz Silenciosa / Cloister of Silent Light" loading="lazy">
+            <img src="img/horizontes/09_Claustro_de_Luz_Silenciosa_Cloister_of_Silent_Light.jpg" alt="Claustro de Luz Silenciosa / Cloister of Silent Light" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">05 / 10</span>
@@ -876,7 +890,7 @@
 
         <figure class="art-card" data-index="5" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/10_Bruma_Naciente_en_el_Mar_Morning_Mist_at_Sea.jpg" alt="Bruma Naciente en el Mar / Morning Mist at Sea" loading="lazy">
+            <img src="img/horizontes/10_Bruma_Naciente_en_el_Mar_Morning_Mist_at_Sea.jpg" alt="Bruma Naciente en el Mar / Morning Mist at Sea" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">06 / 10</span>
@@ -887,7 +901,7 @@
 
         <figure class="art-card" data-index="6" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/01_Reflejos_de_Ceniza_y_Ambar_Ash_and_Amber_Reflections.jpg" alt="Reflejos de Ceniza y Ámbar / Ash and Amber Reflections" loading="lazy">
+            <img src="img/horizontes/01_Reflejos_de_Ceniza_y_Ambar_Ash_and_Amber_Reflections.jpg" alt="Reflejos de Ceniza y Ámbar / Ash and Amber Reflections" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">07 / 10</span>
@@ -898,7 +912,7 @@
 
         <figure class="art-card" data-index="7" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/04_Rayos_de_Luz_en_el_Patio_Sunbeams_in_the_Courtyard.jpg" alt="Rayos de Luz en el Patio / Sunbeams in the Courtyard" loading="lazy">
+            <img src="img/horizontes/04_Rayos_de_Luz_en_el_Patio_Sunbeams_in_the_Courtyard.jpg" alt="Rayos de Luz en el Patio / Sunbeams in the Courtyard" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">08 / 10</span>
@@ -909,7 +923,7 @@
 
         <figure class="art-card" data-index="8" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/05_Trama_Serena_en_Salvia_Serene_Sage_Texture.jpg" alt="Trama Serena en Salvia / Serene Sage Texture" loading="lazy">
+            <img src="img/horizontes/05_Trama_Serena_en_Salvia_Serene_Sage_Texture.jpg" alt="Trama Serena en Salvia / Serene Sage Texture" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">09 / 10</span>
@@ -920,7 +934,7 @@
 
         <figure class="art-card" data-index="9" data-series="hor">
           <div class="art-media">
-            <img src="img/horizontes/08_Sombra_de_Olivo_y_Barro_Olive_Shadow_and_Clay.jpg" alt="Sombra de Olivo y Barro / Olive Shadow and Clay" loading="lazy">
+            <img src="img/horizontes/08_Sombra_de_Olivo_y_Barro_Olive_Shadow_and_Clay.jpg" alt="Sombra de Olivo y Barro / Olive Shadow and Clay" loading="lazy" draggable="false">
           </div>
           <figcaption class="art-caption">
             <span class="art-num">10 / 10</span>
@@ -978,7 +992,7 @@
           </div>
           <div class="clause">
             <span class="clause-title">Archivos / Master files</span>
-            <p>Archivos maestros listos para impresión a 300 DPI.<br><span style="color:#8E8E88;">Print-ready master files at 300 DPI.</span></p>
+            <p>Entrega de archivos maestros a 300 DPI listos para impresión tras acuerdo de licencia.<br><span style="color:#8E8E88;">300 DPI print-ready master files delivered upon licensing agreement.</span></p>
           </div>
           <div class="clause">
             <span class="clause-title">Liquidación / Settlement</span>
@@ -1016,7 +1030,7 @@
     <button class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">&#8250;</button>
     <div class="lb-inner">
       <figure class="lb-figure">
-        <img id="lbImg" src="" alt="">
+        <img id="lbImg" src="" alt="" draggable="false">
         <figcaption class="lb-caption">
           <span class="lb-num" id="lbNum"></span>
           <p class="lb-title-es" id="lbEs"></p>
@@ -1029,6 +1043,13 @@
 
   <script>
     (function(){
+      // Image protection
+      document.addEventListener('contextmenu', function(e){
+        if(e.target.closest('img, .art-media, .lb-figure')){ e.preventDefault(); }
+      });
+      document.addEventListener('dragstart', function(e){
+        if(e.target.closest('img, .art-media, .lb-figure')){ e.preventDefault(); }
+      });
       const cards = Array.from(document.querySelectorAll('.art-card'));
       const lb = document.getElementById('lightbox');
       const lbImg = document.getElementById('lbImg');
