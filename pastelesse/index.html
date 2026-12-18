@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>PASTELESSE — Capsule Collection | EduArt (Eduardo Ramírez de Cartagena)</title>
+  <meta name="description" content="Private B2B curated capsule. PASTELESSE by EduArt — 21 exclusive pastel works for Giclée reproduction on canvas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#FAF9F6;
+      --bg-warm:#F5F2ED;
+      --ink:#2A2A28;
+      --ink-soft:#5C5C58;
+      --ink-muted:#7A7A74;
+      --line:#E6E2DB;
+      --accent:#B8A88A;
+      --accent-soft:#D9D1C3;
+      --white:#FFFFFF;
+      --serif:'Cormorant Garamond','Georgia',serif;
+      --sans:'Lato','Helvetica Neue',Arial,sans-serif;
+      --max:1280px;
+    }
+    *,*::before,*::after{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:var(--sans);
+      font-weight:300;
+      line-height:1.7;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{display:block;max-width:100%;height:auto;}
+    a{color:inherit;}
+
+    /* Header */
+    .site-header{
+      padding:24px 40px;
+      border-bottom:1px solid var(--line);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:24px;
+      background:var(--bg);
+    }
+    .brand-lockup{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+    .brand-mark{
+      font-family:var(--serif);
+      font-size:1.1rem;
+      letter-spacing:0.28em;
+      text-transform:uppercase;
+      color:var(--ink);
+      text-decoration:none;
+      font-weight:500;
+    }
+    .brand-mark span{
+      display:block;
+      font-family:var(--sans);
+      font-size:0.62rem;
+      letter-spacing:0.22em;
+      color:var(--ink-muted);
+      margin-top:6px;
+      font-weight:400;
+    }
+    .header-logo{
+      display:block;
+      height:80px;
+      width:auto;
+      max-height:80px;
+      flex:0 0 auto;
+    }
+    .header-note{
+      font-size:0.62rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:var(--ink-muted);
+      text-align:right;
+    }
+
+    /* Hero */
+    .hero{
+      padding:96px 40px 72px;
+      text-align:center;
+      max-width:980px;
+      margin:0 auto;
+    }
+    .eyebrow{
+      font-size:0.66rem;
+      letter-spacing:0.32em;
+      text-transform:uppercase;
+      color:var(--ink-muted);
+      margin:0 0 32px;
+      font-weight:400;
+      display:inline-block;
+      padding-bottom:18px;
+      border-bottom:1px solid var(--accent-soft);
+    }
+    .hero h1{
+      font-family:var(--serif);
+      font-size:clamp(2.2rem,5.2vw,4.1rem);
+      line-height:1.15;
+      font-weight:400;
+      margin:0 0 18px;
+      letter-spacing:0.01em;
+      color:#1f1f1d;
+    }
+    .hero h1 .soft{
+      color:#6A6862;
+      font-style:italic;
+    }
+    .hero .byline{
+      font-family:var(--serif);
+      font-size:1.25rem;
+      color:var(--ink-soft);
+      margin:0 0 36px;
+      font-style:italic;
+      letter-spacing:0.01em;
+    }
+    .hero .curatorial{
+      max-width:760px;
+      margin:0 auto;
+      font-size:0.92rem;
+      color:var(--ink-soft);
+      line-height:1.95;
+    }
+    .hero .curatorial p{margin:0 0 10px;}
+    .hero .curatorial .lang{
+      font-size:0.63rem;
+      letter-spacing:0.18em;
+      text-transform:uppercase;
+      color:var(--accent);
+      font-weight:700;
+      margin-right:8px;
+    }
+    .hero .curatorial .en{
+      color:#74746E;
+      font-size:0.88rem;
+    }
+    .hero-meta{
+      margin-top:44px;
+      display:flex;
+      justify-content:center;
+      gap:28px;
+      flex-wrap:wrap;
+      font-size:0.64rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:var(--ink-muted);
+    }
+    .hero-meta span{position:relative;}
+    .hero-meta span:not(:last-child)::after{
+      content:'·';
+      position:absolute;
+      right:-17px;
+      color:var(--accent-soft);
+    }
+
+    /* Section */
+    .collection-section{
+      padding:72px 40px 32px;
+      max-width:var(--max);
+      margin:0 auto;
+    }
+    .section-head{
+      text-align:center;
+      margin-bottom:52px;
+      padding-bottom:34px;
+      border-bottom:1px solid var(--line);
+    }
+    .section-kicker{
+      font-size:0.63rem;
+      letter-spacing:0.28em;
+      text-transform:uppercase;
+      color:var(--accent);
+      margin:0 0 14px;
+      font-weight:700;
+    }
+    .section-head h2{
+      font-family:var(--serif);
+      font-size:clamp(1.9rem,3.8vw,3rem);
+      font-weight:400;
+      margin:0 0 10px;
+      color:#222220;
+      line-height:1.2;
+    }
+    .section-head h2 em{
+      font-style:italic;
+      color:#666660;
+      font-weight:400;
+    }
+    .section-head .count{
+      font-size:0.68rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:var(--ink-muted);
+      margin-top:14px;
+    }
+
+    /* Grid */
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      gap:46px 34px;
+    }
+    .art-card{
+      margin:0;
+      min-width:0;
+      cursor:pointer;
+    }
+    .art-media{
+      background:#F0EDEA;
+      padding:10px;
+      border:1px solid #EBE7E0;
+      transition:all 0.35s ease;
+      overflow:hidden;
+    }
+    .art-card:hover .art-media{
+      box-shadow:0 14px 40px rgba(42,42,40,0.08);
+      transform:translateY(-3px);
+      border-color:#DDD7CC;
+    }
+    .art-media img{
+      width:100%;
+      height:auto;
+      display:block;
+      transition:transform 0.6s ease;
+      background:#EAE7E1;
+    }
+    .art-card:hover .art-media img{
+      transform:scale(1.012);
+    }
+    .art-caption{
+      padding:16px 4px 0;
+      text-align:left;
+    }
+    .art-num{
+      font-size:0.6rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:var(--accent);
+      display:block;
+      margin-bottom:6px;
+      font-weight:700;
+    }
+    .art-title-es{
+      font-family:var(--serif);
+      font-size:1.22rem;
+      color:#252523;
+      margin:0 0 4px;
+      line-height:1.3;
+      font-weight:500;
+    }
+    .art-title-en{
+      font-family:var(--sans);
+      font-size:0.68rem;
+      letter-spacing:0.1em;
+      color:#7C7C76;
+      margin:0;
+      text-transform:uppercase;
+      font-weight:400;
+    }
+
+    /* Divider */
+    .section-divider{
+      max-width:var(--max);
+      margin:28px auto 0;
+      padding:0 40px;
+    }
+    .section-divider hr{
+      border:0;
+      border-top:1px solid var(--line);
+      margin:0;
+    }
+
+    /* Terms */
+    .terms-section{
+      padding:84px 40px 90px;
+      background:var(--bg-warm);
+      margin-top:56px;
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+    }
+    .terms-inner{
+      max-width:1120px;
+      margin:0 auto;
+    }
+    .terms-head{
+      text-align:center;
+      margin-bottom:50px;
+    }
+    .terms-head h2{
+      font-family:var(--serif);
+      font-size:clamp(1.9rem,3.5vw,2.9rem);
+      font-weight:400;
+      margin:0 0 10px;
+      color:#222220;
+    }
+    .terms-head h2 em{font-style:italic;color:#666660;}
+    .terms-head p{
+      font-size:0.84rem;
+      color:var(--ink-muted);
+      max-width:680px;
+      margin:14px auto 0;
+      line-height:1.9;
+    }
+    .terms-grid{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:28px;
+      margin-bottom:32px;
+    }
+    .term-card{
+      background:#FCFBF8;
+      border:1px solid #E5E0D8;
+      padding:38px 34px 34px;
+    }
+    .term-label{
+      font-size:0.6rem;
+      letter-spacing:0.24em;
+      text-transform:uppercase;
+      color:var(--accent);
+      font-weight:700;
+      margin:0 0 14px;
+      display:block;
+    }
+    .term-card h3{
+      font-family:var(--serif);
+      font-size:1.75rem;
+      font-weight:400;
+      margin:0 0 8px;
+      color:#232321;
+      line-height:1.25;
+    }
+    .term-card .term-sub{
+      font-size:0.76rem;
+      color:var(--ink-muted);
+      margin:0 0 22px;
+      line-height:1.7;
+    }
+    .term-price{
+      font-family:var(--serif);
+      font-size:2.3rem;
+      color:#2A2A28;
+      margin:0 0 6px;
+      line-height:1.1;
+    }
+    .term-price small{
+      font-size:0.95rem;
+      color:#6E6E68;
+      font-family:var(--sans);
+      font-weight:300;
+      letter-spacing:0.02em;
+    }
+    .term-detail{
+      font-size:0.78rem;
+      color:var(--ink-soft);
+      line-height:1.9;
+      margin:18px 0 0;
+      padding-top:18px;
+      border-top:1px solid #EAE6DF;
+    }
+    .price-table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+      font-size:0.8rem;
+    }
+    .price-table td{
+      padding:10px 0;
+      border-bottom:1px solid #ECEAE8;
+      vertical-align:top;
+      color:var(--ink-soft);
+    }
+    .price-table tr:last-child td{border-bottom:0;}
+    .price-table td:last-child{
+      text-align:right;
+      color:#2A2A28;
+      font-weight:400;
+      white-space:nowrap;
+      padding-left:16px;
+    }
+    .price-table .format-name{
+      font-weight:400;
+      color:#333330;
+      display:block;
+    }
+    .price-table .format-ref{
+      font-size:0.7rem;
+      color:#84847E;
+    }
+
+    .clauses{
+      display:grid;
+      grid-template-columns:repeat(4, minmax(0,1fr));
+      gap:0;
+      border:1px solid #E5E0D8;
+      background:#FCFBF8;
+    }
+    .clause{
+      padding:26px 24px;
+      border-right:1px solid #E5E0D8;
+    }
+    .clause:last-child{border-right:0;}
+    .clause-title{
+      font-size:0.6rem;
+      letter-spacing:0.18em;
+      text-transform:uppercase;
+      color:#3A3A36;
+      font-weight:700;
+      margin:0 0 8px;
+      display:block;
+    }
+    .clause p{
+      margin:0;
+      font-size:0.74rem;
+      color:var(--ink-muted);
+      line-height:1.75;
+    }
+    .terms-note{
+      margin-top:26px;
+      font-size:0.72rem;
+      color:#7A7A74;
+      line-height:1.85;
+      text-align:center;
+      max-width:860px;
+      margin-left:auto;
+      margin-right:auto;
+    }
+
+    /* Contact / Footer */
+    .contact-section{
+      padding:84px 40px 60px;
+      text-align:center;
+      max-width:720px;
+      margin:0 auto;
+    }
+    .contact-section .eyebrow{margin-bottom:24px;}
+    .contact-section h2{
+      font-family:var(--serif);
+      font-size:2.4rem;
+      font-weight:400;
+      margin:0 0 16px;
+      color:#222220;
+    }
+    .contact-section p{
+      font-size:0.86rem;
+      color:var(--ink-soft);
+      line-height:1.9;
+      margin:0 0 30px;
+    }
+    .btn-contact{
+      display:inline-block;
+      padding:16px 38px;
+      background:#2A2A28;
+      color:#F8F7F4;
+      text-decoration:none;
+      font-size:0.67rem;
+      letter-spacing:0.22em;
+      text-transform:uppercase;
+      font-weight:700;
+      transition:all 0.25s ease;
+      border:1px solid #2A2A28;
+    }
+    .btn-contact:hover{
+      background:transparent;
+      color:#2A2A28;
+    }
+    .contact-email{
+      display:block;
+      margin-top:18px;
+      font-size:0.78rem;
+      color:var(--ink-muted);
+      letter-spacing:0.04em;
+    }
+    .contact-email a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--accent-soft);}
+    .contact-email a:hover{color:var(--ink);}
+
+    .site-footer{
+      padding:30px 40px 40px;
+      border-top:1px solid var(--line);
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+      font-size:0.64rem;
+      letter-spacing:0.14em;
+      text-transform:uppercase;
+      color:#8A8A84;
+    }
+    .site-footer a{color:#7A7A74;text-decoration:none;}
+    .site-footer a:hover{color:var(--ink);}
+
+    /* Lightbox */
+    .lightbox{
+      position:fixed;
+      inset:0;
+      background:rgba(250,249,246,0.96);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:1000;
+      padding:28px;
+    }
+    .lightbox.open{display:flex;}
+    .lb-inner{
+      max-width:min(1200px, 92vw);
+      max-height:92vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+    .lb-figure{
+      margin:0;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+    .lb-figure img{
+      max-width:min(1200px, 92vw);
+      max-height:78vh;
+      width:auto;
+      height:auto;
+      object-fit:contain;
+      box-shadow:0 18px 60px rgba(0,0,0,0.10);
+      background:#F0EDEA;
+    }
+    .lb-caption{
+      margin-top:18px;
+      text-align:center;
+      padding:0 10px;
+    }
+    .lb-num{
+      font-size:0.6rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:var(--accent);
+      font-weight:700;
+      display:block;
+      margin-bottom:6px;
+    }
+    .lb-title-es{
+      font-family:var(--serif);
+      font-size:1.5rem;
+      color:#252523;
+      margin:0 0 4px;
+    }
+    .lb-title-en{
+      font-size:0.66rem;
+      letter-spacing:0.14em;
+      text-transform:uppercase;
+      color:#777771;
+      margin:0;
+    }
+    .lb-close{
+      position:absolute;
+      top:18px;
+      right:24px;
+      background:none;
+      border:0;
+      font-family:var(--sans);
+      font-size:0.7rem;
+      letter-spacing:0.18em;
+      text-transform:uppercase;
+      color:#666660;
+      cursor:pointer;
+      padding:10px;
+    }
+    .lb-close:hover{color:#1a1a18;}
+    .lb-nav{
+      position:absolute;
+      top:50%;
+      transform:translateY(-50%);
+      background:none;
+      border:0;
+      font-family:var(--serif);
+      font-size:2.4rem;
+      color:#777771;
+      cursor:pointer;
+      padding:20px;
+      line-height:1;
+      transition:color 0.2s;
+    }
+    .lb-nav:hover{color:#1a1a18;}
+    .lb-prev{left:10px;}
+    .lb-next{right:10px;}
+    .lb-counter{
+      position:absolute;
+      bottom:18px;
+      left:50%;
+      transform:translateX(-50%);
+      font-size:0.62rem;
+      letter-spacing:0.2em;
+      text-transform:uppercase;
+      color:#8A8A84;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px){
+      .clauses{grid-template-columns:repeat(2,minmax(0,1fr));}
+      .clause:nth-child(2){border-right:0;}
+      .clause:nth-child(1),.clause:nth-child(2){border-bottom:1px solid #E5E0D8;}
+    }
+    @media (max-width: 900px){
+      .gallery-grid{grid-template-columns:repeat(2, minmax(0,1fr));gap:34px 22px;}
+      .terms-grid{grid-template-columns:1fr;}
+    }
+    @media (max-width: 700px){
+      .site-header{padding:20px 22px;flex-direction:column;align-items:flex-start;}
+      .brand-lockup{gap:14px;}
+      .header-logo{height:64px;max-height:64px;}
+      .header-note{text-align:left;}
+      .hero{padding:64px 22px 48px;}
+      .collection-section{padding:52px 22px 20px;}
+      .section-divider{padding:0 22px;}
+      .terms-section{padding:60px 22px 64px;}
+      .contact-section{padding:64px 22px 48px;}
+      .site-footer{padding:26px 22px 34px;flex-direction:column;}
+      .gallery-grid{grid-template-columns:1fr;gap:38px;}
+      .art-media{padding:8px;}
+      .clauses{grid-template-columns:1fr;}
+      .clause{border-right:0;border-bottom:1px solid #E5E0D8;}
+      .clause:last-child{border-bottom:0;}
+      .lb-nav{font-size:1.8rem;padding:12px;}
+      .lb-prev{left:2px;}
+      .lb-next{right:2px;}
+      .term-card{padding:28px 22px;}
+    }
+    @media print{
+      .lightbox,.btn-contact,.lb-nav,.lb-close{display:none !important;}
+      body{background:#fff;}
+      .art-card{break-inside:avoid; page-break-inside:avoid;}
+      .terms-section{page-break-before:always; break-before:page;}
+      .term-card,.clause,.terms-grid,.clauses,.terms-head,.terms-note,.terms-inner{break-inside:avoid; page-break-inside:avoid;}
+      .section-head{break-after:avoid; page-break-after:avoid;}
+      .site-header{border-bottom:1px solid #ccc;}
+      .header-logo{max-height:56px;}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand-lockup">
+      <img class="header-logo" src="../assets/logo_banner_original.png" alt="DudeDuArt logo">
+      <a class="brand-mark" href="https://dudeduart.es/" aria-label="DudeDuArt">
+        DUDEDUART
+        <span>Eduardo Ramírez de Cartagena</span>
+      </a>
+    </div>
+    <div class="header-note">Private viewing room<br>Prepared for PastelBrush</div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introducción">
+      <p class="eyebrow">Private B2B Curated Capsule &middot; Prepared for PastelBrush</p>
+      <h1>PASTELESSE<br><span class="soft">Capsule Collection by EduArt</span></h1>
+      <p class="byline">Eduardo Ramírez de Cartagena</p>
+      <div class="curatorial">
+        <p><span class="lang">ES</span>Presentación de esta colección cápsula de 21 obras exclusivas en tonos pastel, concebida específicamente para reproducción Giclée sobre lienzo en espacios contemporáneos (salón, dormitorio, oficina y hostelería).</p>
+        <p class="en"><span class="lang">EN</span>A presentation of this curated capsule collection of 21 exclusive pastel-toned works, conceived specifically for Giclée reproduction on canvas in contemporary spaces (living rooms, bedrooms, offices and hospitality environments).</p>
+      </div>
+      <div class="hero-meta">
+        <span>21 Works</span>
+        <span>2 Series</span>
+        <span>Giclée on Canvas</span>
+        <span>300 DPI Master Files</span>
+      </div>
+    </section>
+
+    <!-- SERIE I -->
+    <section class="collection-section" id="mediterraneo" aria-label="Serie I Costa Mediterránea">
+      <div class="section-head">
+        <p class="section-kicker">Serie I</p>
+        <h2>Costa Mediterránea <em>/ Mediterranean Coast</em></h2>
+        <p class="count">11 Obras / 11 Works</p>
+      </div>
+
+      <div class="gallery-grid" id="grid-mediterraneo">
+        <figure class="art-card" data-index="0" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/01_Torre_sobre_el_Acantilado_Cliffside_Watchtower.jpg" alt="Torre sobre el Acantilado / Cliffside Watchtower" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">01 / 11</span>
+            <p class="art-title-es">Torre sobre el Acantilado</p>
+            <p class="art-title-en">Cliffside Watchtower</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="1" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/02_Balcon_Blanco_al_Mediterraneo_White_Balcony_Over_the_Sea.jpg" alt="Balcón Blanco al Mediterráneo / White Balcony Over the Sea" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">02 / 11</span>
+            <p class="art-title-es">Balcón Blanco al Mediterráneo</p>
+            <p class="art-title-en">White Balcony Over the Sea</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="2" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/03_Bahia_de_la_Torre_Antigua_Ancient_Tower_Bay.jpg" alt="Bahía de la Torre Antigua / Ancient Tower Bay" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">03 / 11</span>
+            <p class="art-title-es">Bahía de la Torre Antigua</p>
+            <p class="art-title-en">Ancient Tower Bay</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="3" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/04_Callejon_de_Buganvillas_Bougainvillea_Alley.jpg" alt="Callejón de Buganvillas / Bougainvillea Alley" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">04 / 11</span>
+            <p class="art-title-es">Callejón de Buganvillas</p>
+            <p class="art-title-en">Bougainvillea Alley</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="4" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/05_Barcas_bajo_el_Castillo_Boats_Beneath_the_Castle.jpg" alt="Barcas bajo el Castillo / Boats Beneath the Castle" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">05 / 11</span>
+            <p class="art-title-es">Barcas bajo el Castillo</p>
+            <p class="art-title-en">Boats Beneath the Castle</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="5" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/06_Cala_de_los_Penones_Sea_Stacks_Cove.jpg" alt="Cala de los Peñones / Sea Stacks Cove" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">06 / 11</span>
+            <p class="art-title-es">Cala de los Peñones</p>
+            <p class="art-title-en">Sea Stacks Cove</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="6" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/07_El_Faro_de_la_Calma_Lighthouse_of_Calm.jpg" alt="El Faro de la Calma / Lighthouse of Calm" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">07 / 11</span>
+            <p class="art-title-es">El Faro de la Calma</p>
+            <p class="art-title-en">Lighthouse of Calm</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="7" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/08_Horizonte_Blanco_en_la_Costa_White_Coastal_Horizon.jpg" alt="Horizonte Blanco en la Costa / White Coastal Horizon" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">08 / 11</span>
+            <p class="art-title-es">Horizonte Blanco en la Costa</p>
+            <p class="art-title-en">White Coastal Horizon</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="8" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/09_Barcas_en_Agua_Cristalina_Boats_on_Crystal_Water.jpg" alt="Barcas en Agua Cristalina / Boats on Crystal Water" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">09 / 11</span>
+            <p class="art-title-es">Barcas en Agua Cristalina</p>
+            <p class="art-title-en">Boats on Crystal Water</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="9" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/10_Rincon_Florido_hacia_el_Mar_Blossoming_Path_to_the_Sea.jpg" alt="Rincón Florido hacia el Mar / Blossoming Path to the Sea" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">10 / 11</span>
+            <p class="art-title-es">Rincón Florido hacia el Mar</p>
+            <p class="art-title-en">Blossoming Path to the Sea</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="10" data-series="med">
+          <div class="art-media">
+            <img src="img/mediterraneo/11_Tejados_sobre_la_Bahia_Rooftops_Above_the_Bay.jpg" alt="Tejados sobre la Bahía / Rooftops Above the Bay" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">11 / 11</span>
+            <p class="art-title-es">Tejados sobre la Bahía</p>
+            <p class="art-title-en">Rooftops Above the Bay</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><hr></div>
+
+    <!-- SERIE II -->
+    <section class="collection-section" id="horizontes" aria-label="Serie II Horizontes y Calma">
+      <div class="section-head">
+        <p class="section-kicker">Serie II</p>
+        <h2>Horizontes &amp; Calma <em>/ Horizons &amp; Stillness</em></h2>
+        <p class="count">10 Obras / 10 Works</p>
+      </div>
+
+      <div class="gallery-grid" id="grid-horizontes">
+        <figure class="art-card" data-index="0" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/02_Geometria_Calida_en_Espatula_Warm_Palette_Knife_Geometry.jpg" alt="Geometría Cálida en Espátula / Warm Palette Knife Geometry" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">01 / 10</span>
+            <p class="art-title-es">Geometría Cálida en Espátula</p>
+            <p class="art-title-en">Warm Palette Knife Geometry</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="1" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/03_Orilla_de_Luz_Dorada_Golden_Light_Shoreline.jpg" alt="Orilla de Luz Dorada / Golden Light Shoreline" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">02 / 10</span>
+            <p class="art-title-es">Orilla de Luz Dorada</p>
+            <p class="art-title-en">Golden Light Shoreline</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="2" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/06_Dunas_bajo_el_Sol_Velado_Dunes_Under_Veiled_Sun.jpg" alt="Dunas bajo el Sol Velado / Dunes Under Veiled Sun" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">03 / 10</span>
+            <p class="art-title-es">Dunas bajo el Sol Velado</p>
+            <p class="art-title-en">Dunes Under Veiled Sun</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="3" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/07_Velero_en_la_Calma_Sailboat_in_Stillness.jpg" alt="Velero en la Calma / Sailboat in Stillness" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">04 / 10</span>
+            <p class="art-title-es">Velero en la Calma</p>
+            <p class="art-title-en">Sailboat in Stillness</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="4" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/09_Claustro_de_Luz_Silenciosa_Cloister_of_Silent_Light.jpg" alt="Claustro de Luz Silenciosa / Cloister of Silent Light" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">05 / 10</span>
+            <p class="art-title-es">Claustro de Luz Silenciosa</p>
+            <p class="art-title-en">Cloister of Silent Light</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="5" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/10_Bruma_Naciente_en_el_Mar_Morning_Mist_at_Sea.jpg" alt="Bruma Naciente en el Mar / Morning Mist at Sea" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">06 / 10</span>
+            <p class="art-title-es">Bruma Naciente en el Mar</p>
+            <p class="art-title-en">Morning Mist at Sea</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="6" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/01_Reflejos_de_Ceniza_y_Ambar_Ash_and_Amber_Reflections.jpg" alt="Reflejos de Ceniza y Ámbar / Ash and Amber Reflections" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">07 / 10</span>
+            <p class="art-title-es">Reflejos de Ceniza y Ámbar</p>
+            <p class="art-title-en">Ash and Amber Reflections</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="7" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/04_Rayos_de_Luz_en_el_Patio_Sunbeams_in_the_Courtyard.jpg" alt="Rayos de Luz en el Patio / Sunbeams in the Courtyard" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">08 / 10</span>
+            <p class="art-title-es">Rayos de Luz en el Patio</p>
+            <p class="art-title-en">Sunbeams in the Courtyard</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="8" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/05_Trama_Serena_en_Salvia_Serene_Sage_Texture.jpg" alt="Trama Serena en Salvia / Serene Sage Texture" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">09 / 10</span>
+            <p class="art-title-es">Trama Serena en Salvia</p>
+            <p class="art-title-en">Serene Sage Texture</p>
+          </figcaption>
+        </figure>
+
+        <figure class="art-card" data-index="9" data-series="hor">
+          <div class="art-media">
+            <img src="img/horizontes/08_Sombra_de_Olivo_y_Barro_Olive_Shadow_and_Clay.jpg" alt="Sombra de Olivo y Barro / Olive Shadow and Clay" loading="lazy">
+          </div>
+          <figcaption class="art-caption">
+            <span class="art-num">10 / 10</span>
+            <p class="art-title-es">Sombra de Olivo y Barro</p>
+            <p class="art-title-en">Olive Shadow and Clay</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TERMS -->
+    <section class="terms-section" id="licensing" aria-label="Condiciones de licencia">
+      <div class="terms-inner">
+        <div class="terms-head">
+          <p class="section-kicker">B2B Licensing</p>
+          <h2>Condiciones de Licencia Giclée <em>/ B2B Licensing Terms</em></h2>
+          <p>Dos modalidades flexibles para la comercialización de la colección PASTELESSE en reproducción Giclée sobre lienzo. <span style="color:#8A8A84;">Two flexible models for the commercialization of the PASTELESSE collection as Giclée reproductions on canvas.</span></p>
+        </div>
+
+        <div class="terms-grid">
+          <div class="term-card">
+            <span class="term-label">Opción A / Option A</span>
+            <h3>Royalty por porcentaje</h3>
+            <p class="term-sub">Royalty on net sales</p>
+            <p class="term-price">20 % <small>sobre el precio neto de venta</small></p>
+            <p class="term-detail">Se aplica un 20 % sobre el precio neto de venta por cada unidad vendida de la colección PASTELESSE. <br><span style="color:#84847E;">A 20% royalty is applied on the net sale price for each unit sold from the PASTELESSE collection.</span></p>
+          </div>
+
+          <div class="term-card">
+            <span class="term-label">Opción B / Option B</span>
+            <h3>Tarifa fija por unidad</h3>
+            <p class="term-sub">Fixed fee per unit sold</p>
+            <table class="price-table" aria-label="Tarifas por formato">
+              <tr>
+                <td><span class="format-name">Formato Pequeño / Small</span><span class="format-ref">PVP ref. ~97 €</span></td>
+                <td>15 € / ud.</td>
+              </tr>
+              <tr>
+                <td><span class="format-name">Formato Mediano / Medium</span><span class="format-ref">PVP ref. ~132 €</span></td>
+                <td>22 € / ud.</td>
+              </tr>
+              <tr>
+                <td><span class="format-name">Gran Formato / Large</span><span class="format-ref">PVP ref. ~157 €+</span></td>
+                <td>28 € / ud.</td>
+              </tr>
+            </table>
+            <p class="term-detail">Tarifa fija por unidad vendida según el formato de reproducción. <br><span style="color:#84847E;">Fixed fee per sold unit according to reproduction format.</span></p>
+          </div>
+        </div>
+
+        <div class="clauses" aria-label="Cláusulas clave">
+          <div class="clause">
+            <span class="clause-title">Licencia / License</span>
+            <p>Licencia no exclusiva de reproducción Giclée sobre lienzo.<br><span style="color:#8E8E88;">Non-exclusive Giclée on canvas reproduction license.</span></p>
+          </div>
+          <div class="clause">
+            <span class="clause-title">Archivos / Master files</span>
+            <p>Archivos maestros listos para impresión a 300 DPI.<br><span style="color:#8E8E88;">Print-ready master files at 300 DPI.</span></p>
+          </div>
+          <div class="clause">
+            <span class="clause-title">Liquidación / Settlement</span>
+            <p>Liquidación trimestral.<br><span style="color:#8E8E88;">Quarterly settlement.</span></p>
+          </div>
+          <div class="clause">
+            <span class="clause-title">Colección / Collection</span>
+            <p>21 obras exclusivas en 2 series curadas para PastelBrush.<br><span style="color:#8E8E88;">21 exclusive works in 2 curated series for PastelBrush.</span></p>
+          </div>
+        </div>
+
+        <p class="terms-note">Esta propuesta está sujeta a acuerdo final entre las partes. Las condiciones definitivas (territorio, duración, reporting y material de marca) se formalizarán en el contrato de licencia. / This proposal is subject to final agreement between both parties. Definitive terms (territory, duration, reporting and branding materials) will be formalized in the license agreement.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contacto" aria-label="Contacto">
+      <p class="eyebrow">Private B2B Proposal</p>
+      <h2>Contacto</h2>
+      <p>Para solicitar el dossier completo, los archivos maestros o formalizar la licencia de la colección PASTELESSE.<br><span style="color:#7E7E78;">To request the full dossier, master files or formalize the PASTELESSE collection license.</span></p>
+      <a class="btn-contact" href="mailto:eduardoramirez@edusse.es?subject=PASTELESSE%20%E2%80%94%20B2B%20Licensing%20Inquiry%20(PastelBrush)">Contactar / Get in touch</a>
+      <span class="contact-email"><a href="mailto:eduardoramirez@edusse.es">eduardoramirez@edusse.es</a></span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© EduArt (Eduardo Ramírez de Cartagena) · PASTELESSE Capsule Collection</div>
+    <div>Private document · Not for public distribution</div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Vista ampliada">
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">Cerrar / Close</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">&#8249;</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">&#8250;</button>
+    <div class="lb-inner">
+      <figure class="lb-figure">
+        <img id="lbImg" src="" alt="">
+        <figcaption class="lb-caption">
+          <span class="lb-num" id="lbNum"></span>
+          <p class="lb-title-es" id="lbEs"></p>
+          <p class="lb-title-en" id="lbEn"></p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <script>
+    (function(){
+      const cards = Array.from(document.querySelectorAll('.art-card'));
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbNum = document.getElementById('lbNum');
+      const lbEs = document.getElementById('lbEs');
+      const lbEn = document.getElementById('lbEn');
+      const lbCounter = document.getElementById('lbCounter');
+      const closeBtn = document.getElementById('lbClose');
+      const prevBtn = document.getElementById('lbPrev');
+      const nextBtn = document.getElementById('lbNext');
+      let current = -1;
+
+      const data = cards.map((card) => {
+        const img = card.querySelector('img');
+        return {
+          src: img.getAttribute('src'),
+          alt: img.getAttribute('alt'),
+          num: card.querySelector('.art-num').textContent.trim(),
+          es: card.querySelector('.art-title-es').textContent.trim(),
+          en: card.querySelector('.art-title-en').textContent.trim(),
+          series: card.dataset.series
+        };
+      });
+
+      function open(i){
+        current = i;
+        const d = data[i];
+        lbImg.src = d.src;
+        lbImg.alt = d.alt;
+        lbNum.textContent = d.num + (d.series === 'med' ? ' · Costa Mediterránea' : ' · Horizontes & Calma');
+        lbEs.textContent = d.es;
+        lbEn.textContent = d.en;
+        lbCounter.textContent = (i + 1) + ' / ' + data.length;
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden','false');
+        document.body.style.overflow = 'hidden';
+      }
+      function close(){
+        lb.classList.remove('open');
+        lb.setAttribute('aria-hidden','true');
+        document.body.style.overflow = '';
+        lbImg.src = '';
+        current = -1;
+      }
+      function show(delta){
+        if(current < 0) return;
+        const next = (current + delta + data.length) % data.length;
+        open(next);
+      }
+
+      cards.forEach((card, i) => {
+        card.addEventListener('click', () => open(i));
+        card.addEventListener('keydown', (e) => {
+          if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); }
+        });
+        card.setAttribute('tabindex','0');
+        card.setAttribute('role','button');
+        card.setAttribute('aria-label','Ampliar obra ' + (i+1));
+      });
+
+      closeBtn.addEventListener('click', close);
+      prevBtn.addEventListener('click', (e) => { e.stopPropagation(); show(-1); });
+      nextBtn.addEventListener('click', (e) => { e.stopPropagation(); show(1); });
+      lb.addEventListener('click', (e) => { if(e.target === lb) close(); });
+
+      document.addEventListener('keydown', (e) => {
+        if(!lb.classList.contains('open')) return;
+        if(e.key === 'Escape') close();
+        if(e.key === 'ArrowLeft') show(-1);
+        if(e.key === 'ArrowRight') show(1);
+      });
+    })();
+  </script>
+</body>
+</html>
