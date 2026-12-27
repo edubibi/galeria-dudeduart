@@ -958,7 +958,7 @@ footer {
 }
 
 .moving-art-content {
-    max-width: 1200px;
+    max-width: 1320px;
     margin: 0 auto;
     text-align: center;
 }
@@ -982,7 +982,7 @@ footer {
 
 .moving-art-grid {
     display: flex;
-    gap: 3rem;
+    gap: 2rem;
     justify-content: center;
     flex-wrap: wrap;
     margin-top: 2rem;
@@ -993,7 +993,8 @@ footer {
     border: none;
     border-radius: 0;
     padding: 0;
-    max-width: 380px;
+    flex: 1 1 280px;
+    max-width: 370px;
     width: 100%;
     box-sizing: border-box;
     transition: transform 0.4s ease;
